@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Database — contains private screen data
+*.db
+*.sqlite
+*.sqlite3
+
+# Screenshots — private screen captures
+screenshots/
+
+# Model files — too large for GitHub
+models/
+*.gguf
+*.bin
+*.safetensors
+*.llamafile
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
